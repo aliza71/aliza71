@@ -12,7 +12,7 @@ What happens when a missed cancellation costs five times as much as a false alar
 
 In a simulation with 1,000 subscriptions, my churn model flags 60 accounts at a 0.50 cutoff. Of those, 35 cancel. Lower the cutoff to 0.30 and the model catches 106 cancellations, but the call list grows to 234. That leaves a practical question for a retention team. Are 71 more potential cancellations worth 174 more calls?
 
-**[Explore the 3D density map](https://aliza71.github.io/aliza71/) · [Browse the Python code](https://github.com/aliza71/aliza71/blob/main/projects.py)
+[Explore the 3D density map](https://aliza71.github.io/aliza71/) · [Browse the Python code](https://github.com/aliza71/aliza71/blob/main/projects.py)
 
 ## Selected work
 
